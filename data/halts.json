@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-17T21:46:06Z",
+  "lastUpdated": "2026-12-18T01:02:13Z",
   "sources": {
     "nasdaq": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts",
     "nyse": "https://www.nyse.com/trade/trading-halts"
   },
   "halts": [
     {
-      "symbol": "BIII=",
-      "name": "",
-      "exchange": "NYSE",
+      "symbol": "MKTX",
+      "name": "MarketAxess Holdings Inc",
+      "exchange": "Nasdaq",
       "haltDate": "2026-12-17",
-      "haltTime": "15:51:46",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-12-17",
-      "resumptionQuoteTime": "16:02:30",
-      "resumptionTradeTime": "16:02:30",
+      "haltTime": "19:50:00",
+      "reasonCode": "T12",
+      "reason": "Additional Information Requested by Nasdaq",
+      "resumptionDate": "",
+      "resumptionQuoteTime": "",
+      "resumptionTradeTime": "",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -30,6 +30,19 @@
       "resumptionQuoteTime": "",
       "resumptionTradeTime": "16:02:30",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "BIII=",
+      "name": "",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-17",
+      "haltTime": "15:51:46",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-17",
+      "resumptionQuoteTime": "16:02:30",
+      "resumptionTradeTime": "16:02:30",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "GVAI",
@@ -58,19 +71,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "BIII U",
-      "name": "\"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
-      "exchange": "NYSE",
-      "haltDate": "2026-12-17",
-      "haltTime": "15:39:28",
-      "reasonCode": "",
-      "reason": "LULD Pause",
-      "resumptionDate": "2026-12-17",
-      "resumptionQuoteTime": "",
-      "resumptionTradeTime": "15:44:55",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "BIII=",
       "name": "",
       "exchange": "NYSE",
@@ -82,6 +82,19 @@
       "resumptionQuoteTime": "15:44:55",
       "resumptionTradeTime": "15:44:55",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "BIII U",
+      "name": "\"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-17",
+      "haltTime": "15:39:28",
+      "reasonCode": "",
+      "reason": "LULD Pause",
+      "resumptionDate": "2026-12-17",
+      "resumptionQuoteTime": "",
+      "resumptionTradeTime": "15:44:55",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
       "symbol": "GVAI",
