@@ -1,10 +1,826 @@
 {
-  "lastUpdated": "2026-12-22T02:38:00Z",
+  "lastUpdated": "2026-12-22T19:04:52Z",
   "sources": {
     "nasdaq": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts",
     "nyse": "https://www.nyse.com/api/trade-halts/historical/download"
   },
   "halts": [
+    {
+      "symbol": "SMXT",
+      "name": "Solarmax Technology Inc. CS",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "14:03:35",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "14:03:35",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "MMTXU",
+      "name": "Miluna Acquisition Cp Ut",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "13:26:15",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "13:31:15",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "13:14:30",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "13:24:30",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "RGTC",
+      "name": "Corgi RGTI 2x Daily ETF",
+      "exchange": "Non NASDAQ",
+      "haltDate": "2026-12-22",
+      "haltTime": "13:11:10",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "13:16:10",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "NCI",
+      "name": "Neo-Concept Internat Cl A OS",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "13:05:15",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "13:10:15",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "13:01:20",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "13:11:20",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "WPAC U",
+      "name": "\"White Pearl Acquisition Corp. Units, each consisting of one Class A ordinary share and one right to receive one-fifth (1/5) of one Class A ordinary sh\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:59:58",
+      "reasonCode": "",
+      "reason": "LULD Pause",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "13:23:54",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "WPAC=",
+      "name": "",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:59:58",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "13:23:54",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "HCACU",
+      "name": "Hall Chadwick Acq Unit",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:58:30",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "13:23:30",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "HCAC",
+      "name": "Hall Chadwick Acq Cl A Ord Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:55:29",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "13:00:29",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:55:19",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "13:00:19",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:50:00",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:55:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:44:19",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:49:19",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "HCAC",
+      "name": "Hall Chadwick Acq Cl A Ord Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:44:17",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:54:17",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "AATD",
+      "name": "Serapha Bio, Inc. Common Stock",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:41:04",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:46:04",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "HCAC",
+      "name": "Hall Chadwick Acq Cl A Ord Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:37:54",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:42:54",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "HCACU",
+      "name": "Hall Chadwick Acq Unit",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:36:08",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:46:09",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "AATD",
+      "name": "Serapha Bio, Inc. Common Stock",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:25:42",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:35:43",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "FFM",
+      "name": "Fairmount Biotech Opp Class A",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:20:11",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:25:11",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "12:09:30",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:14:30",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "HCAC",
+      "name": "Hall Chadwick Acq Cl A Ord Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:59:30",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:04:30",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "BWET",
+      "name": "Breakwave Tanker Shipping ETF",
+      "exchange": "NYSE Arca",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:58:07",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:03:07",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "BWET",
+      "name": "Breakwave Tanker Shipping ETF",
+      "exchange": "NYSE Arca",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:52:52",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "11:57:52",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:50:51",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:00:56",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "HCACU",
+      "name": "Hall Chadwick Acq Unit",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:49:00",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:24:01",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:40:00",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "11:50:05",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "AATD",
+      "name": "Serapha Bio, Inc. Common Stock",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:34:56",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "12:25:03",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "TLIH",
+      "name": "Ten-League Intl Hld Ltd Ord",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:33:00",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "11:38:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "HCACU",
+      "name": "Hall Chadwick Acq Unit",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:29:46",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "11:44:47",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:23:31",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "11:39:12",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "TLIH",
+      "name": "Ten-League Intl Hld Ltd Ord",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:18:17",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "11:28:17",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "DPU",
+      "name": "Nexpu Ltd Class A Ordinary Shs",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:14:03",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "11:19:03",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "BIII=",
+      "name": "",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:10:52",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "11:15:52",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "BIII U",
+      "name": "\"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-22",
+      "haltTime": "11:10:52",
+      "reasonCode": "",
+      "reason": "LULD Pause",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "11:15:52",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:58:50",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "11:23:16",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "HCACU",
+      "name": "Hall Chadwick Acq Unit",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:50:49",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:55:49",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:48:30",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:58:31",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:43:05",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:48:05",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:32:42",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:42:42",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:26:50",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:31:50",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:20:54",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:25:54",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "HCACU",
+      "name": "Hall Chadwick Acq Unit",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:16:10",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:32:02",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:15:37",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:20:37",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "RUBI",
+      "name": "Rubico Inc.",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:13:28",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:23:28",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:10:07",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:15:07",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "RUBI",
+      "name": "Rubico Inc.",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:06:02",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:11:02",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "BIII=",
+      "name": "",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:03:01",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:09:15",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "BIII U",
+      "name": "\"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-22",
+      "haltTime": "10:03:01",
+      "reasonCode": "",
+      "reason": "LULD Pause",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:09:15",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "LVWR",
+      "name": "LiveWire Group, Inc. Common Stock",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:55:22",
+      "reasonCode": "H11",
+      "reason": "Regulatory Concern",
+      "resumptionDate": "",
+      "resumptionTime": "",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "BIII U",
+      "name": "\"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:54:57",
+      "reasonCode": "",
+      "reason": "LULD Pause",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:00:02",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "BIII=",
+      "name": "",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:54:57",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:00:02",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:51:49",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:09:52",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "FHIL",
+      "name": "Federated Hermes International Leaders ETF",
+      "exchange": "Non NASDAQ",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:46:18",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "09:51:18",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:45:57",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "09:50:57",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "RUBI",
+      "name": "Rubico Inc.",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:45:20",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "10:00:21",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "FRGT",
+      "name": "Freight Tech Inc. Ord Shs",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:45:16",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "09:50:16",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "CURX",
+      "name": "Curanex Pharmaceuticals Inc CS",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:42:11",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "09:47:11",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "WTG",
+      "name": "Wintergrn Acq Cp Ord",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:38:04",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "09:48:04",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "PMAX",
+      "name": "Powell Max Ltd Cl A Ord Shs",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:37:00",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "09:42:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "ELOG",
+      "name": "Eastern International Ord Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:35:39",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "09:40:39",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:35:32",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "09:45:32",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "SVAQU",
+      "name": "Silicon Valley Acquisition Cor",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:35:20",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "09:40:20",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "AATD",
+      "name": "Serapha Bio, Inc. Common Stock",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:31:57",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "11:34:28",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "ELOG",
+      "name": "Eastern International Ord Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:30:23",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "09:35:23",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd. Or Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-22",
+      "haltTime": "09:30:16",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "09:35:16",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "ECCC",
+      "name": "Eagle Point Credit Company 6.50% Series C Term Preferred Shares due 2031",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-22",
+      "haltTime": "08:33:41",
+      "reasonCode": "T2",
+      "reason": "News Released",
+      "resumptionDate": "",
+      "resumptionTime": "",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "SOC",
+      "name": "Sable Offshore Corp. Common Stock",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-22",
+      "haltTime": "08:29:37",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "09:30:08",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "WYY",
+      "name": "WidePoint Corporation Common Stock",
+      "exchange": "AMEX",
+      "haltDate": "2026-12-22",
+      "haltTime": "06:56:19",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-12-22",
+      "resumptionTime": "08:15:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
     {
       "symbol": "IMTE",
       "name": "Integrated Media Tech ORDS",
@@ -14,31 +830,7 @@
       "reasonCode": "M1",
       "reason": "M1",
       "resumptionDate": "",
-      "resumptionTime": "",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "AATD",
-      "name": "Serapha Bio, Inc. Common Stock",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-21",
-      "haltTime": "20:56:00",
-      "reasonCode": "M1",
-      "reason": "M1",
-      "resumptionDate": "",
-      "resumptionTime": "",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "ENGY",
-      "name": "Expion Energy, Inc. CMN STK",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-21",
-      "haltTime": "20:56:00",
-      "reasonCode": "M1",
-      "reason": "M1",
-      "resumptionDate": "",
-      "resumptionTime": "",
+      "resumptionTime": "08:00:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -50,7 +842,31 @@
       "reasonCode": "M1",
       "reason": "M1",
       "resumptionDate": "",
-      "resumptionTime": "",
+      "resumptionTime": "08:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "ENGY",
+      "name": "Expion Energy, Inc. CMN STK",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-21",
+      "haltTime": "20:56:00",
+      "reasonCode": "M1",
+      "reason": "M1",
+      "resumptionDate": "",
+      "resumptionTime": "08:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "AATD",
+      "name": "Serapha Bio, Inc. Common Stock",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-21",
+      "haltTime": "20:56:00",
+      "reasonCode": "M1",
+      "reason": "M1",
+      "resumptionDate": "",
+      "resumptionTime": "08:00:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -62,7 +878,7 @@
       "reasonCode": "M1",
       "reason": "M1",
       "resumptionDate": "",
-      "resumptionTime": "",
+      "resumptionTime": "08:00:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -90,8 +906,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "HCHL",
-      "name": "Happy City Holdings Limited Class A Ordinary shares",
+      "symbol": "MGN",
+      "name": "Megan Holdings Limited Class A Ordinary Shares",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-21",
       "haltTime": "20:37:28",
@@ -102,8 +918,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "MGN",
-      "name": "Megan Holdings Limited Class A Ordinary Shares",
+      "symbol": "HCHL",
+      "name": "Happy City Holdings Limited Class A Ordinary shares",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-21",
       "haltTime": "20:37:28",
@@ -462,18 +1278,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "BIII=",
-      "name": "",
-      "exchange": "NYSE",
-      "haltDate": "2026-12-21",
-      "haltTime": "10:25:23",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-12-21",
-      "resumptionTime": "10:30:23",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "BIII U",
       "name": "\"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
       "exchange": "NYSE",
@@ -484,6 +1288,18 @@
       "resumptionDate": "2026-12-21",
       "resumptionTime": "10:30:23",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "BIII=",
+      "name": "",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-21",
+      "haltTime": "10:25:23",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-21",
+      "resumptionTime": "10:30:23",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "JAGX",
@@ -906,18 +1722,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "FHIL",
-      "name": "Federated Hermes International Leaders ETF",
-      "exchange": "Non NASDAQ",
-      "haltDate": "2026-12-21",
-      "haltTime": "09:30:26",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-12-21",
-      "resumptionTime": "09:35:26",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "IMC",
       "name": "IMC Rare Earths Ltd Ordinary Shares",
       "exchange": "AMEX",
@@ -927,6 +1731,18 @@
       "reason": "Volatility Trading Pause (LULD)",
       "resumptionDate": "2026-12-21",
       "resumptionTime": "09:48:25",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "FHIL",
+      "name": "Federated Hermes International Leaders ETF",
+      "exchange": "Non NASDAQ",
+      "haltDate": "2026-12-21",
+      "haltTime": "09:30:26",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-21",
+      "resumptionTime": "09:35:26",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -975,54 +1791,6 @@
       "reason": "News and Resumption Times",
       "resumptionDate": "2026-12-21",
       "resumptionTime": "09:50:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "BMGL",
-      "name": "Basel Medical Group Ltd Ord Sh",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-20",
-      "haltTime": "20:56:00",
-      "reasonCode": "M1",
-      "reason": "M1",
-      "resumptionDate": "2026-12-21",
-      "resumptionTime": "08:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "MTEK",
-      "name": "Maris-Tech Ltd. Ord Sh",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-20",
-      "haltTime": "20:56:00",
-      "reasonCode": "M1",
-      "reason": "M1",
-      "resumptionDate": "2026-12-21",
-      "resumptionTime": "08:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "VGAS",
-      "name": "Verde Clean Fuels, Inc.",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-20",
-      "haltTime": "20:56:00",
-      "reasonCode": "M1",
-      "reason": "M1",
-      "resumptionDate": "2026-12-21",
-      "resumptionTime": "08:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "OLB",
-      "name": "The OLB Group, Inc. Common Stk",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-20",
-      "haltTime": "20:56:00",
-      "reasonCode": "M1",
-      "reason": "M1",
-      "resumptionDate": "2026-12-21",
-      "resumptionTime": "08:00:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -1148,6 +1916,54 @@
     {
       "symbol": "APVO",
       "name": "Aptevo Therapeutics",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-20",
+      "haltTime": "20:56:00",
+      "reasonCode": "M1",
+      "reason": "M1",
+      "resumptionDate": "2026-12-21",
+      "resumptionTime": "08:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "MTEK",
+      "name": "Maris-Tech Ltd. Ord Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-20",
+      "haltTime": "20:56:00",
+      "reasonCode": "M1",
+      "reason": "M1",
+      "resumptionDate": "2026-12-21",
+      "resumptionTime": "08:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "OLB",
+      "name": "The OLB Group, Inc. Common Stk",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-20",
+      "haltTime": "20:56:00",
+      "reasonCode": "M1",
+      "reason": "M1",
+      "resumptionDate": "2026-12-21",
+      "resumptionTime": "08:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "VGAS",
+      "name": "Verde Clean Fuels, Inc.",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-20",
+      "haltTime": "20:56:00",
+      "reasonCode": "M1",
+      "reason": "M1",
+      "resumptionDate": "2026-12-21",
+      "resumptionTime": "08:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "BMGL",
+      "name": "Basel Medical Group Ltd Ord Sh",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-20",
       "haltTime": "20:56:00",
@@ -1302,18 +2118,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "BIII U",
-      "name": "\"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
-      "exchange": "NYSE",
-      "haltDate": "2026-12-18",
-      "haltTime": "15:24:25",
-      "reasonCode": "",
-      "reason": "LULD Pause",
-      "resumptionDate": "2026-12-18",
-      "resumptionTime": "15:29:34",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "BIII=",
       "name": "",
       "exchange": "NYSE",
@@ -1330,11 +2134,11 @@
       "name": "\"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
       "exchange": "NYSE",
       "haltDate": "2026-12-18",
-      "haltTime": "15:15:02",
+      "haltTime": "15:24:25",
       "reasonCode": "",
       "reason": "LULD Pause",
       "resumptionDate": "2026-12-18",
-      "resumptionTime": "15:20:14",
+      "resumptionTime": "15:29:34",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
@@ -1348,6 +2152,18 @@
       "resumptionDate": "2026-12-18",
       "resumptionTime": "15:20:14",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "BIII U",
+      "name": "\"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-18",
+      "haltTime": "15:15:02",
+      "reasonCode": "",
+      "reason": "LULD Pause",
+      "resumptionDate": "2026-12-18",
+      "resumptionTime": "15:20:14",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
       "symbol": "RC PRC",
@@ -1482,18 +2298,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "BIII=",
-      "name": "",
-      "exchange": "NYSE",
-      "haltDate": "2026-12-18",
-      "haltTime": "14:25:39",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-12-18",
-      "resumptionTime": "14:30:50",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "BIII U",
       "name": "\"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
       "exchange": "NYSE",
@@ -1504,6 +2308,18 @@
       "resumptionDate": "2026-12-18",
       "resumptionTime": "14:30:50",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "BIII=",
+      "name": "",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-18",
+      "haltTime": "14:25:39",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-18",
+      "resumptionTime": "14:30:50",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "MSOS",
@@ -1986,18 +2802,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "BIII=",
-      "name": "",
-      "exchange": "NYSE",
-      "haltDate": "2026-12-18",
-      "haltTime": "12:04:51",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-12-18",
-      "resumptionTime": "12:09:58",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "BIII U",
       "name": "\"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
       "exchange": "NYSE",
@@ -2008,6 +2812,18 @@
       "resumptionDate": "2026-12-18",
       "resumptionTime": "12:09:58",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "BIII=",
+      "name": "",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-18",
+      "haltTime": "12:04:51",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-18",
+      "resumptionTime": "12:09:58",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "FFTT",
@@ -2046,18 +2862,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "BIII=",
-      "name": "",
-      "exchange": "NYSE",
-      "haltDate": "2026-12-18",
-      "haltTime": "11:56:50",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-12-18",
-      "resumptionTime": "12:03:28",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "BIII U",
       "name": "\"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
       "exchange": "NYSE",
@@ -2068,6 +2872,18 @@
       "resumptionDate": "2026-12-18",
       "resumptionTime": "12:03:28",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "BIII=",
+      "name": "",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-18",
+      "haltTime": "11:56:50",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-18",
+      "resumptionTime": "12:03:28",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "FFTT",
@@ -2598,42 +3414,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "ZNB",
-      "name": "Zeta Network Group Class A Ord",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-17",
-      "haltTime": "20:56:00",
-      "reasonCode": "M1",
-      "reason": "M1",
-      "resumptionDate": "2026-12-18",
-      "resumptionTime": "08:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "DCX",
-      "name": "Digital Currency X Tec Cl A OS",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-17",
-      "haltTime": "20:56:00",
-      "reasonCode": "M1",
-      "reason": "M1",
-      "resumptionDate": "2026-12-18",
-      "resumptionTime": "08:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "ZYN",
-      "name": "PTL LTD Ord A",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-17",
-      "haltTime": "20:56:00",
-      "reasonCode": "M1",
-      "reason": "M1",
-      "resumptionDate": "2026-12-18",
-      "resumptionTime": "08:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "AZI",
       "name": "Autozi Internet Tech Cl A OS",
       "exchange": "Nasdaq",
@@ -2660,6 +3440,42 @@
     {
       "symbol": "WFF",
       "name": "WF Hldg Ltd Ord",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-17",
+      "haltTime": "20:56:00",
+      "reasonCode": "M1",
+      "reason": "M1",
+      "resumptionDate": "2026-12-18",
+      "resumptionTime": "08:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "ZNB",
+      "name": "Zeta Network Group Class A Ord",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-17",
+      "haltTime": "20:56:00",
+      "reasonCode": "M1",
+      "reason": "M1",
+      "resumptionDate": "2026-12-18",
+      "resumptionTime": "08:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "ZYN",
+      "name": "PTL LTD Ord A",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-17",
+      "haltTime": "20:56:00",
+      "reasonCode": "M1",
+      "reason": "M1",
+      "resumptionDate": "2026-12-18",
+      "resumptionTime": "08:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "DCX",
+      "name": "Digital Currency X Tec Cl A OS",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-17",
       "haltTime": "20:56:00",
@@ -3138,18 +3954,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "RC-C",
-      "name": "",
-      "exchange": "NYSE",
-      "haltDate": "2026-12-17",
-      "haltTime": "12:18:37",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-12-17",
-      "resumptionTime": "12:24:05",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "RC PRC",
       "name": "Ready Capital Corporation 6.25% Series C Cumulative Convertible Preferred Stock",
       "exchange": "NYSE",
@@ -3160,6 +3964,18 @@
       "resumptionDate": "2026-12-17",
       "resumptionTime": "12:24:05",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "RC-C",
+      "name": "",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-17",
+      "haltTime": "12:18:37",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-17",
+      "resumptionTime": "12:24:05",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "DFSC",
@@ -3222,18 +4038,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "IIPR-B",
-      "name": "",
-      "exchange": "NYSE",
-      "haltDate": "2026-12-17",
-      "haltTime": "11:04:44",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-12-17",
-      "resumptionTime": "11:09:56",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "IIPR PRB",
       "name": "\"Innovative Industrial Properties, Inc. 9.25% Series B Cumulative Redeemable Preferred Stock\"",
       "exchange": "NYSE",
@@ -3244,6 +4048,18 @@
       "resumptionDate": "2026-12-17",
       "resumptionTime": "11:09:56",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "IIPR-B",
+      "name": "",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-17",
+      "haltTime": "11:04:44",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-12-17",
+      "resumptionTime": "11:09:56",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "NEWTO",
@@ -3654,8 +4470,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "DPU",
-      "name": "Nexpu Ltd Class A Ordinary Shs",
+      "symbol": "PMAX",
+      "name": "Powell Max Ltd Cl A Ord Shs",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-16",
       "haltTime": "20:56:00",
@@ -3666,8 +4482,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "PMAX",
-      "name": "Powell Max Ltd Cl A Ord Shs",
+      "symbol": "DPU",
+      "name": "Nexpu Ltd Class A Ordinary Shs",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-16",
       "haltTime": "20:56:00",
@@ -4374,8 +5190,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "BGL",
-      "name": "Blue Gold Limited Cl A OS",
+      "symbol": "COMT",
+      "name": "iShares GSCI Commodity Dynamic Roll Strategy ETF",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-14",
       "haltTime": "20:56:00",
@@ -4398,8 +5214,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "COMT",
-      "name": "iShares GSCI Commodity Dynamic Roll Strategy ETF",
+      "symbol": "BGL",
+      "name": "Blue Gold Limited Cl A OS",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-14",
       "haltTime": "20:56:00",
@@ -7662,18 +8478,6 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "SLG",
-      "name": "SL Green Realty Corp Common Stock",
-      "exchange": "NYSE",
-      "haltDate": "2026-12-07",
-      "haltTime": "11:06:39",
-      "reasonCode": "T3",
-      "reason": "News and Resumption Times",
-      "resumptionDate": "2026-12-07",
-      "resumptionTime": "11:44:18",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "WFF",
       "name": "WF Hldg Ltd Ord",
       "exchange": "Nasdaq",
@@ -7695,6 +8499,18 @@
       "reason": "News and Resumption Times",
       "resumptionDate": "2026-12-07",
       "resumptionTime": "11:45:16",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "SLG",
+      "name": "SL Green Realty Corp Common Stock",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-07",
+      "haltTime": "11:06:39",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-12-07",
+      "resumptionTime": "11:44:18",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -8538,18 +9354,6 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "ABTS",
-      "name": "Abits Group Inc Ord Shs",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-06",
-      "haltTime": "20:55:00",
-      "reasonCode": "M1",
-      "reason": "M1",
-      "resumptionDate": "2026-12-07",
-      "resumptionTime": "08:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "VIVS",
       "name": "\"VivoSim Labs, Inc. Common Stock\"",
       "exchange": "Nasdaq",
@@ -8560,6 +9364,30 @@
       "resumptionDate": "2026-12-07",
       "resumptionTime": "08:00:00",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "TSGB",
+      "name": "Treasure Global Inc Cmn",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-06",
+      "haltTime": "20:55:00",
+      "reasonCode": "M1",
+      "reason": "M1",
+      "resumptionDate": "2026-12-07",
+      "resumptionTime": "08:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "ABTS",
+      "name": "Abits Group Inc Ord Shs",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-06",
+      "haltTime": "20:55:00",
+      "reasonCode": "M1",
+      "reason": "M1",
+      "resumptionDate": "2026-12-07",
+      "resumptionTime": "08:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "FRSX",
@@ -8634,18 +9462,6 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "TSGB",
-      "name": "Treasure Global Inc Cmn",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-06",
-      "haltTime": "20:55:00",
-      "reasonCode": "M1",
-      "reason": "M1",
-      "resumptionDate": "2026-12-07",
-      "resumptionTime": "08:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "LABT",
       "name": "Lakewood-Amedex Biothera Com S",
       "exchange": "Nasdaq",
@@ -8718,8 +9534,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "AHT PRD",
-      "name": "\"Ashford Hospitality Trust, Inc. 8.45% Series D\"",
+      "symbol": "AHT PRI",
+      "name": "\"Ashford Hospitality Trust, Inc. 7.50% Series I Cumulative Preferred Stock\"",
       "exchange": "NYSE",
       "haltDate": "2026-12-04",
       "haltTime": "16:40:20",
@@ -8731,30 +9547,6 @@
     },
     {
       "symbol": "AHT",
-      "name": "\"Ashford Hospitality Trust, Inc.\"",
-      "exchange": "NYSE",
-      "haltDate": "2026-12-04",
-      "haltTime": "16:40:20",
-      "reasonCode": "",
-      "reason": "News Dissemination",
-      "resumptionDate": "",
-      "resumptionTime": "",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "AHT PRG",
-      "name": "\"Ashford Hospitality Trust, Inc   7.375% Series G Cumulative Preferred Stock\"",
-      "exchange": "NYSE",
-      "haltDate": "2026-12-04",
-      "haltTime": "16:40:20",
-      "reasonCode": "",
-      "reason": "News Dissemination",
-      "resumptionDate": "",
-      "resumptionTime": "",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "AHT PRF",
       "name": "\"Ashford Hospitality Trust, Inc.\"",
       "exchange": "NYSE",
       "haltDate": "2026-12-04",
@@ -8778,8 +9570,32 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "AHT PRI",
-      "name": "\"Ashford Hospitality Trust, Inc. 7.50% Series I Cumulative Preferred Stock\"",
+      "symbol": "AHT PRF",
+      "name": "\"Ashford Hospitality Trust, Inc.\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-04",
+      "haltTime": "16:40:20",
+      "reasonCode": "",
+      "reason": "News Dissemination",
+      "resumptionDate": "",
+      "resumptionTime": "",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "AHT PRD",
+      "name": "\"Ashford Hospitality Trust, Inc. 8.45% Series D\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-12-04",
+      "haltTime": "16:40:20",
+      "reasonCode": "",
+      "reason": "News Dissemination",
+      "resumptionDate": "",
+      "resumptionTime": "",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "AHT PRG",
+      "name": "\"Ashford Hospitality Trust, Inc   7.375% Series G Cumulative Preferred Stock\"",
       "exchange": "NYSE",
       "haltDate": "2026-12-04",
       "haltTime": "16:40:20",
@@ -10122,6 +10938,30 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
+      "symbol": "IREG",
+      "name": "Leverage Shares 2X Long IREN Daily ETF",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-03",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "USGG",
+      "name": "Leverage Shares 2X Long USAR Daily ETF",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-03",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
       "symbol": "ONDG",
       "name": "Leverage Shares 2X Long ONDS Daily ETF",
       "exchange": "Nasdaq",
@@ -10136,6 +10976,18 @@
     {
       "symbol": "UUUG",
       "name": "Leverage Shares 2X Long UUUU Daily ETF",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-03",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "CIFG",
+      "name": "Leverage Shares 2X Long CIFR Daily ETF",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-03",
       "haltTime": "19:50:00",
@@ -10170,42 +11022,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "CIFG",
-      "name": "Leverage Shares 2X Long CIFR Daily ETF",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-03",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "USGG",
-      "name": "Leverage Shares 2X Long USAR Daily ETF",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-03",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "IREG",
-      "name": "Leverage Shares 2X Long IREN Daily ETF",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-03",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "CAN",
       "name": "Canaan Inc. ADS",
       "exchange": "Nasdaq",
@@ -10215,18 +11031,6 @@
       "reason": "News Pending",
       "resumptionDate": "",
       "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "CCHH",
-      "name": "CCH Holdings Lt Class A Ord Sh",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-03",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -10251,6 +11055,18 @@
       "reason": "News Pending",
       "resumptionDate": "",
       "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "CCHH",
+      "name": "CCH Holdings Lt Class A Ord Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-03",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -10674,8 +11490,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "FCHL",
-      "name": "Fitness Champs Holdings Limited Common Stock",
+      "symbol": "CHSN",
+      "name": "Chanson International Holding Class A Ordinary Shares",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-03",
       "haltTime": "02:30:54",
@@ -10686,8 +11502,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "CHSN",
-      "name": "Chanson International Holding Class A Ordinary Shares",
+      "symbol": "FCHL",
+      "name": "Fitness Champs Holdings Limited Common Stock",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-03",
       "haltTime": "02:30:54",
@@ -10734,6 +11550,18 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
+      "symbol": "SXTP",
+      "name": "\"60 Degrees Pharmaceuticals, Inc. Common Stock\"",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-02",
+      "haltTime": "02:35:48",
+      "reasonCode": "",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
       "symbol": "TGHL",
       "name": "The GrowHub Limited Class A Ordinary Shares",
       "exchange": "Nasdaq",
@@ -10760,18 +11588,6 @@
     {
       "symbol": "TECH",
       "name": "Bio-Techne Corp.",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-02",
-      "haltTime": "02:35:48",
-      "reasonCode": "",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "SXTP",
-      "name": "\"60 Degrees Pharmaceuticals, Inc. Common Stock\"",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-02",
       "haltTime": "02:35:48",
@@ -10818,8 +11634,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "SXTP",
-      "name": "60 Degrees Pharma Cmn",
+      "symbol": "TGHL",
+      "name": "The GrowHub Limited Cl A OS",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-01",
       "haltTime": "19:50:00",
@@ -10830,20 +11646,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "TECH",
-      "name": "Bio-Techne Corp Cmn Stk",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-12-01",
-      "haltTime": "19:50:00",
-      "reasonCode": "T12",
-      "reason": "Additional Information Requested by Nasdaq",
-      "resumptionDate": "",
-      "resumptionTime": "00:00:01",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "TGHL",
-      "name": "The GrowHub Limited Cl A OS",
+      "symbol": "SXTP",
+      "name": "60 Degrees Pharma Cmn",
       "exchange": "Nasdaq",
       "haltDate": "2026-12-01",
       "haltTime": "19:50:00",
@@ -10863,6 +11667,18 @@
       "reason": "News Pending",
       "resumptionDate": "",
       "resumptionTime": "",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "TECH",
+      "name": "Bio-Techne Corp Cmn Stk",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-12-01",
+      "haltTime": "19:50:00",
+      "reasonCode": "T12",
+      "reason": "Additional Information Requested by Nasdaq",
+      "resumptionDate": "",
+      "resumptionTime": "00:00:01",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -11982,8 +12798,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "BLCK",
-      "name": "Corgi Crypto Infrastructure ETF",
+      "symbol": "XIGV",
+      "name": "Defiance US 100 Tech Ex Software ETF",
       "exchange": "Cboe BZX",
       "haltDate": "2026-11-30",
       "haltTime": "09:38:36",
@@ -11994,8 +12810,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "XIGV",
-      "name": "Defiance US 100 Tech Ex Software ETF",
+      "symbol": "BLCK",
+      "name": "Corgi Crypto Infrastructure ETF",
       "exchange": "Cboe BZX",
       "haltDate": "2026-11-30",
       "haltTime": "09:38:36",
@@ -12294,6 +13110,30 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
+      "symbol": "WHLR",
+      "name": "Wheeler Real Estate Investment",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-27",
+      "haltTime": "16:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "PBK",
+      "name": "PowerBank Corp Cmn",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-27",
+      "haltTime": "16:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
       "symbol": "GDHG",
       "name": "Golden Heaven Grp Hld Ord A",
       "exchange": "Nasdaq",
@@ -12380,30 +13220,6 @@
     {
       "symbol": "BFRG",
       "name": "Bullfrog AI Holdings, Inc. Cs",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-27",
-      "haltTime": "16:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "PBK",
-      "name": "PowerBank Corp Cmn",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-27",
-      "haltTime": "16:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "WHLR",
-      "name": "Wheeler Real Estate Investment",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-27",
       "haltTime": "16:50:00",
@@ -13218,68 +14034,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "PFSA",
-      "name": "Profusa, Inc.",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-25",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "SPRC",
-      "name": "SciSparc Ltd Os",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-25",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "GMEX",
-      "name": "GMEX ROBOTICS CORP Cl A OS",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-25",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "HUDI",
-      "name": "Huadi International Gp Ord Shs",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-25",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "INLF",
-      "name": "INLIF LIMITED Cl A Ord",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-25",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "SGLY",
-      "name": "Singularity Ft Tch Ltd Cmn",
+      "symbol": "YAAS",
+      "name": "Youxin Tech Ord A",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-25",
       "haltTime": "19:50:00",
@@ -13302,8 +14058,68 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "YAAS",
-      "name": "Youxin Tech Ord A",
+      "symbol": "SGLY",
+      "name": "Singularity Ft Tch Ltd Cmn",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-25",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "INLF",
+      "name": "INLIF LIMITED Cl A Ord",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-25",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "HUDI",
+      "name": "Huadi International Gp Ord Shs",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-25",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "GMEX",
+      "name": "GMEX ROBOTICS CORP Cl A OS",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-25",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "SPRC",
+      "name": "SciSparc Ltd Os",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-25",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "PFSA",
+      "name": "Profusa, Inc.",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-25",
       "haltTime": "19:50:00",
@@ -14082,18 +14898,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "CRD B",
-      "name": "Crawford & Company Class B",
-      "exchange": "NYSE",
-      "haltDate": "2026-11-25",
-      "haltTime": "09:39:12",
-      "reasonCode": "",
-      "reason": "LULD Pause",
-      "resumptionDate": "2026-11-25",
-      "resumptionTime": "09:44:19",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "CRD.B",
       "name": "Crawford & Company Common Stock",
       "exchange": "NYSE",
@@ -14104,6 +14908,18 @@
       "resumptionDate": "2026-11-25",
       "resumptionTime": "09:44:19",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "CRD B",
+      "name": "Crawford & Company Class B",
+      "exchange": "NYSE",
+      "haltDate": "2026-11-25",
+      "haltTime": "09:39:12",
+      "reasonCode": "",
+      "reason": "LULD Pause",
+      "resumptionDate": "2026-11-25",
+      "resumptionTime": "09:44:19",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
       "symbol": "RFAIU",
@@ -15030,6 +15846,42 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
+      "symbol": "JAGX",
+      "name": "\"Jaguar Health, Inc.\"",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-24",
+      "haltTime": "02:47:24",
+      "reasonCode": "",
+      "reason": "News Pending",
+      "resumptionDate": "2026-11-24",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "ISPC",
+      "name": "iSpecimen Inc. Common Stock",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-24",
+      "haltTime": "02:47:24",
+      "reasonCode": "",
+      "reason": "News Pending",
+      "resumptionDate": "2026-11-24",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "RBNE",
+      "name": "Robin Energy Ltd. Common Stock",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-24",
+      "haltTime": "02:47:24",
+      "reasonCode": "",
+      "reason": "News Pending",
+      "resumptionDate": "2026-11-24",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
       "symbol": "GFAI",
       "name": "\"Guardforce AI Co., Limited Ordinary Shares\"",
       "exchange": "Nasdaq",
@@ -15054,44 +15906,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "JAGX",
-      "name": "\"Jaguar Health, Inc.\"",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-24",
-      "haltTime": "02:47:24",
-      "reasonCode": "",
-      "reason": "News Pending",
-      "resumptionDate": "2026-11-24",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "CCTG",
       "name": "CCSC Technology International Holdings Limited Class A Ordinary Shares",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-24",
-      "haltTime": "02:47:24",
-      "reasonCode": "",
-      "reason": "News Pending",
-      "resumptionDate": "2026-11-24",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "RBNE",
-      "name": "Robin Energy Ltd. Common Stock",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-24",
-      "haltTime": "02:47:24",
-      "reasonCode": "",
-      "reason": "News Pending",
-      "resumptionDate": "2026-11-24",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "ISPC",
-      "name": "iSpecimen Inc. Common Stock",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-24",
       "haltTime": "02:47:24",
@@ -16626,18 +17442,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "KMCA",
-      "name": "PLUS Korea Manufacturing Core Alliance Index ETF",
-      "exchange": "NYSE Arca",
-      "haltDate": "2026-11-23",
-      "haltTime": "09:43:53",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-11-23",
-      "resumptionTime": "09:48:53",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "GLX",
       "name": "Corgi GLXY 2x Daily ETF",
       "exchange": "Non NASDAQ",
@@ -16647,6 +17451,18 @@
       "reason": "Volatility Trading Pause (LULD)",
       "resumptionDate": "2026-11-23",
       "resumptionTime": "09:53:53",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "KMCA",
+      "name": "PLUS Korea Manufacturing Core Alliance Index ETF",
+      "exchange": "NYSE Arca",
+      "haltDate": "2026-11-23",
+      "haltTime": "09:43:53",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-11-23",
+      "resumptionTime": "09:48:53",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -17646,68 +18462,20 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "RC-E",
-      "name": "",
-      "exchange": "NYSE",
-      "haltDate": "2026-11-23",
-      "haltTime": "09:30:15",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-11-23",
-      "resumptionTime": "09:35:15",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "ORBX",
-      "name": "Global X Space Tech ETF",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-23",
-      "haltTime": "09:30:15",
-      "reasonCode": "LUDP",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-11-23",
-      "resumptionTime": "09:40:16",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "MYND",
-      "name": "Mynd.ai, Inc. American Depositary Shares",
-      "exchange": "AMEX",
-      "haltDate": "2026-11-23",
-      "haltTime": "09:30:15",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-11-23",
-      "resumptionTime": "09:40:15",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "DGZ",
-      "name": "DB Gold Short ETN due February 15, 2038",
-      "exchange": "NYSE Arca",
-      "haltDate": "2026-11-23",
-      "haltTime": "09:30:15",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-11-23",
-      "resumptionTime": "09:40:15",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "SLVO",
-      "name": "ETRACS Silver Shares Covered Call ETNs due April 21, 2033",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-23",
-      "haltTime": "09:30:15",
-      "reasonCode": "LUDP",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-11-23",
-      "resumptionTime": "09:35:15",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "ONTX",
       "name": "Corgi ONTO 2x Daily ETF",
+      "exchange": "Non NASDAQ",
+      "haltDate": "2026-11-23",
+      "haltTime": "09:30:15",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-11-23",
+      "resumptionTime": "09:35:15",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "BEC",
+      "name": "Corgi BE 2x Daily ETF",
       "exchange": "Non NASDAQ",
       "haltDate": "2026-11-23",
       "haltTime": "09:30:15",
@@ -17730,15 +18498,63 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "BEC",
-      "name": "Corgi BE 2x Daily ETF",
-      "exchange": "Non NASDAQ",
+      "symbol": "SLVO",
+      "name": "ETRACS Silver Shares Covered Call ETNs due April 21, 2033",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-23",
+      "haltTime": "09:30:15",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-11-23",
+      "resumptionTime": "09:35:15",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "MYND",
+      "name": "Mynd.ai, Inc. American Depositary Shares",
+      "exchange": "AMEX",
+      "haltDate": "2026-11-23",
+      "haltTime": "09:30:15",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-11-23",
+      "resumptionTime": "09:40:15",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "ORBX",
+      "name": "Global X Space Tech ETF",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-23",
+      "haltTime": "09:30:15",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-11-23",
+      "resumptionTime": "09:40:16",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "RC-E",
+      "name": "",
+      "exchange": "NYSE",
       "haltDate": "2026-11-23",
       "haltTime": "09:30:15",
       "reasonCode": "M",
       "reason": "Volatility Trading Pause (LULD)",
       "resumptionDate": "2026-11-23",
       "resumptionTime": "09:35:15",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "DGZ",
+      "name": "DB Gold Short ETN due February 15, 2038",
+      "exchange": "NYSE Arca",
+      "haltDate": "2026-11-23",
+      "haltTime": "09:30:15",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-11-23",
+      "resumptionTime": "09:40:15",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -17764,6 +18580,18 @@
       "resumptionDate": "2026-11-23",
       "resumptionTime": "07:20:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "PARAW",
+      "name": "\"Banzai International, Inc. Warrant\"",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-23",
+      "haltTime": "02:49:05",
+      "reasonCode": "",
+      "reason": "News Pending",
+      "resumptionDate": "2026-11-23",
+      "resumptionTime": "09:05:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
       "symbol": "RIME",
@@ -17814,32 +18642,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "PARAW",
-      "name": "\"Banzai International, Inc. Warrant\"",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-23",
-      "haltTime": "02:49:05",
-      "reasonCode": "",
-      "reason": "News Pending",
-      "resumptionDate": "2026-11-23",
-      "resumptionTime": "09:05:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "IPFXW",
-      "name": "Inflection Point Acquisition Corp. VI Warrant",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-23",
-      "haltTime": "02:42:44",
-      "reasonCode": "",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "IMCC",
-      "name": "IM Cannabis Corp. Common Shares",
+      "symbol": "LSTA",
+      "name": "\"Lisata Therapeutics, Inc. Common Stock\"",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-23",
       "haltTime": "02:42:44",
@@ -17862,8 +18666,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "LSTA",
-      "name": "\"Lisata Therapeutics, Inc. Common Stock\"",
+      "symbol": "PARA",
+      "name": "\"Parabolic Technologies, Inc. Class A Common Stock\"",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-23",
       "haltTime": "02:42:44",
@@ -17874,15 +18678,15 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "AEI",
-      "name": "Alset Inc. Common Stock (TX)",
+      "symbol": "IPFXW",
+      "name": "Inflection Point Acquisition Corp. VI Warrant",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-23",
       "haltTime": "02:42:44",
       "reasonCode": "",
       "reason": "News Pending",
-      "resumptionDate": "2026-11-23",
-      "resumptionTime": "09:00:00",
+      "resumptionDate": "",
+      "resumptionTime": "",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
@@ -17898,8 +18702,20 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "BRNX",
-      "name": "BrenX Ltd. Ordinary Shares",
+      "symbol": "IMCC",
+      "name": "IM Cannabis Corp. Common Shares",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-23",
+      "haltTime": "02:42:44",
+      "reasonCode": "",
+      "reason": "News Pending",
+      "resumptionDate": "2026-11-23",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "AEI",
+      "name": "Alset Inc. Common Stock (TX)",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-23",
       "haltTime": "02:42:44",
@@ -17934,8 +18750,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "PARA",
-      "name": "\"Parabolic Technologies, Inc. Class A Common Stock\"",
+      "symbol": "BRNX",
+      "name": "BrenX Ltd. Ordinary Shares",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-23",
       "haltTime": "02:42:44",
@@ -17946,8 +18762,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "ITP",
-      "name": "\"IT Tech Packaging, Inc.\"",
+      "symbol": "TOPP",
+      "name": "Toppoint Holdings Inc.",
       "exchange": "NYSE American",
       "haltDate": "2026-11-23",
       "haltTime": "02:37:28",
@@ -17958,8 +18774,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "TOPP",
-      "name": "Toppoint Holdings Inc.",
+      "symbol": "ITP",
+      "name": "\"IT Tech Packaging, Inc.\"",
       "exchange": "NYSE American",
       "haltDate": "2026-11-23",
       "haltTime": "02:37:28",
@@ -18054,78 +18870,6 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "IPFXU",
-      "name": "Inflection Point Acq VI Unit",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-20",
-      "haltTime": "19:50:00",
-      "reasonCode": "T12",
-      "reason": "Additional Information Requested by Nasdaq",
-      "resumptionDate": "",
-      "resumptionTime": "00:00:01",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "RLYB",
-      "name": "Rallybio Corp Cmn Stk",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-20",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "IPFX",
-      "name": "Inflection Point Ac VI Cl A OS",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-20",
-      "haltTime": "19:50:00",
-      "reasonCode": "T12",
-      "reason": "Additional Information Requested by Nasdaq",
-      "resumptionDate": "",
-      "resumptionTime": "00:00:01",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "AUUD",
-      "name": "Auddia Inc. Common Stock",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-20",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "PARAW",
-      "name": "Banzai International, Inc. W",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-20",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:05:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "AEI",
-      "name": "Alset Inc.",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-20",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "PARA",
       "name": "Parabolic Technologies CL A CS",
       "exchange": "Nasdaq",
@@ -18138,80 +18882,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "BRNX",
-      "name": "BrenX Ltd. Ordinary Shares",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-20",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "AVZO",
-      "name": "Avenzo Therapeutics, Inc. Common Stock",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-20",
-      "haltTime": "19:50:00",
-      "reasonCode": "T3",
-      "reason": "News and Resumption Times",
-      "resumptionDate": "2026-11-23",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "SMTK",
-      "name": "SmartKem, Inc. Common Stock",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-20",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "IMCC",
-      "name": "IM Cannabis Corp. Cm Sh",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-20",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "IPFXW",
-      "name": "Inflection Point Ac VI Warrant",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-20",
-      "haltTime": "19:50:00",
-      "reasonCode": "T12",
-      "reason": "Additional Information Requested by Nasdaq",
-      "resumptionDate": "",
-      "resumptionTime": "00:00:01",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "CYAB",
-      "name": "Cyabra, Inc. CS",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-20",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "RIME",
-      "name": "Algorhythm Hldgs Cmn",
+      "symbol": "SRTM",
+      "name": "Stratum Holdings Corp. Cmn",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-20",
       "haltTime": "19:50:00",
@@ -18234,8 +18906,152 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "SRTM",
-      "name": "Stratum Holdings Corp. Cmn",
+      "symbol": "RIME",
+      "name": "Algorhythm Hldgs Cmn",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-20",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "CYAB",
+      "name": "Cyabra, Inc. CS",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-20",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "IPFXW",
+      "name": "Inflection Point Ac VI Warrant",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-20",
+      "haltTime": "19:50:00",
+      "reasonCode": "T12",
+      "reason": "Additional Information Requested by Nasdaq",
+      "resumptionDate": "",
+      "resumptionTime": "00:00:01",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "IMCC",
+      "name": "IM Cannabis Corp. Cm Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-20",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "SMTK",
+      "name": "SmartKem, Inc. Common Stock",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-20",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "AVZO",
+      "name": "Avenzo Therapeutics, Inc. Common Stock",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-20",
+      "haltTime": "19:50:00",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-11-23",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "AEI",
+      "name": "Alset Inc.",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-20",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "PARAW",
+      "name": "Banzai International, Inc. W",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-20",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:05:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "AUUD",
+      "name": "Auddia Inc. Common Stock",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-20",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "IPFX",
+      "name": "Inflection Point Ac VI Cl A OS",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-20",
+      "haltTime": "19:50:00",
+      "reasonCode": "T12",
+      "reason": "Additional Information Requested by Nasdaq",
+      "resumptionDate": "",
+      "resumptionTime": "00:00:01",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "RLYB",
+      "name": "Rallybio Corp Cmn Stk",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-20",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "IPFXU",
+      "name": "Inflection Point Acq VI Unit",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-20",
+      "haltTime": "19:50:00",
+      "reasonCode": "T12",
+      "reason": "Additional Information Requested by Nasdaq",
+      "resumptionDate": "",
+      "resumptionTime": "00:00:01",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "BRNX",
+      "name": "BrenX Ltd. Ordinary Shares",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-20",
       "haltTime": "19:50:00",
@@ -19866,6 +20682,42 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
+      "symbol": "QID",
+      "name": "ProShares UltraShort QQQ",
+      "exchange": "NYSE Arca",
+      "haltDate": "2026-11-19",
+      "haltTime": "02:43:49",
+      "reasonCode": "",
+      "reason": "Corporate Action",
+      "resumptionDate": "2026-11-19",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "BITO",
+      "name": "ProShares Bitcoin ETF",
+      "exchange": "NYSE Arca",
+      "haltDate": "2026-11-19",
+      "haltTime": "02:43:49",
+      "reasonCode": "",
+      "reason": "Corporate Action",
+      "resumptionDate": "2026-11-19",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "MZZ",
+      "name": "ProShares UltraShort MidCap400",
+      "exchange": "NYSE Arca",
+      "haltDate": "2026-11-19",
+      "haltTime": "02:43:49",
+      "reasonCode": "",
+      "reason": "Corporate Action",
+      "resumptionDate": "2026-11-19",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
       "symbol": "DXD",
       "name": "ProShares UltraShort Dow 30",
       "exchange": "NYSE Arca",
@@ -19890,42 +20742,6 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "BITO",
-      "name": "ProShares Bitcoin ETF",
-      "exchange": "NYSE Arca",
-      "haltDate": "2026-11-19",
-      "haltTime": "02:43:49",
-      "reasonCode": "",
-      "reason": "Corporate Action",
-      "resumptionDate": "2026-11-19",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "QID",
-      "name": "ProShares UltraShort QQQ",
-      "exchange": "NYSE Arca",
-      "haltDate": "2026-11-19",
-      "haltTime": "02:43:49",
-      "reasonCode": "",
-      "reason": "Corporate Action",
-      "resumptionDate": "2026-11-19",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "MZZ",
-      "name": "ProShares UltraShort MidCap400",
-      "exchange": "NYSE Arca",
-      "haltDate": "2026-11-19",
-      "haltTime": "02:43:49",
-      "reasonCode": "",
-      "reason": "Corporate Action",
-      "resumptionDate": "2026-11-19",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "BITI",
       "name": "ProShares Short Bitcoin ETF",
       "exchange": "NYSE Arca",
@@ -19935,6 +20751,18 @@
       "reason": "Corporate Action",
       "resumptionDate": "2026-11-19",
       "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "SMDD",
+      "name": "ProShares UltraPro Short MidCap400",
+      "exchange": "NYSE Arca",
+      "haltDate": "2026-11-18",
+      "haltTime": "19:51:35",
+      "reasonCode": "",
+      "reason": "Corporate Action",
+      "resumptionDate": "",
+      "resumptionTime": "",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
@@ -19952,18 +20780,6 @@
     {
       "symbol": "SSG",
       "name": "ProShares UltraShort Semiconductors",
-      "exchange": "NYSE Arca",
-      "haltDate": "2026-11-18",
-      "haltTime": "19:51:35",
-      "reasonCode": "",
-      "reason": "Corporate Action",
-      "resumptionDate": "",
-      "resumptionTime": "",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "SMDD",
-      "name": "ProShares UltraPro Short MidCap400",
       "exchange": "NYSE Arca",
       "haltDate": "2026-11-18",
       "haltTime": "19:51:35",
@@ -20502,8 +21318,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "ADACW",
-      "name": "American Drive Acquisition Wt",
+      "symbol": "ADACU",
+      "name": "American Drive Acq Co Uts",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-18",
       "haltTime": "07:25:20",
@@ -20526,8 +21342,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "ADACU",
-      "name": "American Drive Acq Co Uts",
+      "symbol": "ADACW",
+      "name": "American Drive Acquisition Wt",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-18",
       "haltTime": "07:25:20",
@@ -21294,6 +22110,18 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
+      "symbol": "SVCCU",
+      "name": "Stellar V Cap Cp Ut",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-17",
+      "haltTime": "09:10:00",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-11-17",
+      "resumptionTime": "09:55:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
       "symbol": "SVCC",
       "name": "Stellar V Cap Ord A",
       "exchange": "Nasdaq",
@@ -21308,18 +22136,6 @@
     {
       "symbol": "SVCCW",
       "name": "Stellar V Cap Wts",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-17",
-      "haltTime": "09:10:00",
-      "reasonCode": "T3",
-      "reason": "News and Resumption Times",
-      "resumptionDate": "2026-11-17",
-      "resumptionTime": "09:55:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "SVCCU",
-      "name": "Stellar V Cap Cp Ut",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-17",
       "haltTime": "09:10:00",
@@ -21474,20 +22290,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "FCDH",
-      "name": "Forcendra Hldg Ltd Ord A",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-16",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "EDBLW",
-      "name": "Edible Garden AG Inc Wt",
+      "symbol": "MOBXW",
+      "name": "Mobix Labs, Inc Warrant",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-16",
       "haltTime": "19:50:00",
@@ -21510,15 +22314,27 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "MOBXW",
-      "name": "Mobix Labs, Inc Warrant",
+      "symbol": "MOBX",
+      "name": "Mobix Labs, Inc. Class A CS",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-16",
       "haltTime": "19:50:00",
       "reasonCode": "T1",
       "reason": "News Pending",
       "resumptionDate": "",
-      "resumptionTime": "09:05:00",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "FCDH",
+      "name": "Forcendra Hldg Ltd Ord A",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-16",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -21531,6 +22347,18 @@
       "reason": "News Pending",
       "resumptionDate": "",
       "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "EDBLW",
+      "name": "Edible Garden AG Inc Wt",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-16",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:05:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -21555,18 +22383,6 @@
       "reason": "News Pending",
       "resumptionDate": "",
       "resumptionTime": "00:00:01",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "MOBX",
-      "name": "Mobix Labs, Inc. Class A CS",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-16",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -22254,6 +23070,18 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
+      "symbol": "DFSCW",
+      "name": "DEFSEC Technologies Inc. Warrant",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-16",
+      "haltTime": "03:10:38",
+      "reasonCode": "",
+      "reason": "News Pending",
+      "resumptionDate": "2026-11-16",
+      "resumptionTime": "09:05:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
       "symbol": "AOHY",
       "name": "Angel Oak High Yield  Opportunities ETF",
       "exchange": "Nasdaq",
@@ -22302,32 +23130,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "DFSCW",
-      "name": "DEFSEC Technologies Inc. Warrant",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-16",
-      "haltTime": "03:10:38",
-      "reasonCode": "",
-      "reason": "News Pending",
-      "resumptionDate": "2026-11-16",
-      "resumptionTime": "09:05:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "CARY",
-      "name": "Angel Oak Income ETF",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-16",
-      "haltTime": "03:05:03",
-      "reasonCode": "",
-      "reason": "News Pending",
-      "resumptionDate": "2026-11-16",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "NCT",
-      "name": "Intercont (Cayman) Limited Class A Ordinary shares",
+      "symbol": "YMT",
+      "name": "Yimutian Inc. American Depositary Shares",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-16",
       "haltTime": "03:05:03",
@@ -22362,8 +23166,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "YMT",
-      "name": "Yimutian Inc. American Depositary Shares",
+      "symbol": "CARY",
+      "name": "Angel Oak Income ETF",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-16",
       "haltTime": "03:05:03",
@@ -22374,56 +23178,20 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "SGRX",
-      "name": "SANGRIX INC. Cl A Ord Sh",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-13",
-      "haltTime": "19:50:00",
-      "reasonCode": "T3",
-      "reason": "News and Resumption Times",
-      "resumptionDate": "2026-11-16",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "YMT",
-      "name": "Yimutian Inc. ADS",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-13",
-      "haltTime": "19:50:00",
-      "reasonCode": "T3",
-      "reason": "News and Resumption Times",
-      "resumptionDate": "2026-11-16",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "CARY",
-      "name": "Angel Oak Income ETF",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-13",
-      "haltTime": "19:50:00",
-      "reasonCode": "T3",
-      "reason": "News and Resumption Times",
-      "resumptionDate": "2026-11-16",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "DFSC",
-      "name": "DEFSEC Technologies Inc. Cm",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-13",
-      "haltTime": "19:50:00",
-      "reasonCode": "T3",
-      "reason": "News and Resumption Times",
-      "resumptionDate": "2026-11-16",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "NCT",
-      "name": "Intercont Cayman Cl A Ord Shs",
+      "name": "Intercont (Cayman) Limited Class A Ordinary shares",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-16",
+      "haltTime": "03:05:03",
+      "reasonCode": "",
+      "reason": "News Pending",
+      "resumptionDate": "2026-11-16",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "MBS",
+      "name": "Angel Oak Mortgage-Backed Securities ETF",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-13",
       "haltTime": "19:50:00",
@@ -22431,6 +23199,30 @@
       "reason": "News and Resumption Times",
       "resumptionDate": "2026-11-16",
       "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "AOHY",
+      "name": "Angel Oak High Yield Opportunities ETF",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-13",
+      "haltTime": "19:50:00",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-11-16",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "DFSCW",
+      "name": "DEFSEC Technologies Inc Wt",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-13",
+      "haltTime": "19:50:00",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-11-16",
+      "resumptionTime": "09:05:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -22458,20 +23250,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "DFSCW",
-      "name": "DEFSEC Technologies Inc Wt",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-13",
-      "haltTime": "19:50:00",
-      "reasonCode": "T3",
-      "reason": "News and Resumption Times",
-      "resumptionDate": "2026-11-16",
-      "resumptionTime": "09:05:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "AOHY",
-      "name": "Angel Oak High Yield Opportunities ETF",
+      "symbol": "DFSC",
+      "name": "DEFSEC Technologies Inc. Cm",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-13",
       "haltTime": "19:50:00",
@@ -22482,8 +23262,44 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "MBS",
-      "name": "Angel Oak Mortgage-Backed Securities ETF",
+      "symbol": "CARY",
+      "name": "Angel Oak Income ETF",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-13",
+      "haltTime": "19:50:00",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-11-16",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "YMT",
+      "name": "Yimutian Inc. ADS",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-13",
+      "haltTime": "19:50:00",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-11-16",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "SGRX",
+      "name": "SANGRIX INC. Cl A Ord Sh",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-13",
+      "haltTime": "19:50:00",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-11-16",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "NCT",
+      "name": "Intercont Cayman Cl A Ord Shs",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-13",
       "haltTime": "19:50:00",
@@ -26754,18 +27570,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "BKHAU",
-      "name": "Black Hawk Acquisition Corpora",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-11",
-      "haltTime": "09:30:16",
-      "reasonCode": "LUDP",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-11-11",
-      "resumptionTime": "09:35:16",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "WSLS",
       "name": "WisdomTree Efficient Long/Short U.S. SmallCap Equity Fund",
       "exchange": "TXSE",
@@ -26776,6 +27580,18 @@
       "resumptionDate": "2026-11-11",
       "resumptionTime": "09:35:16",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "BKHAU",
+      "name": "Black Hawk Acquisition Corpora",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-11",
+      "haltTime": "09:30:16",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-11-11",
+      "resumptionTime": "09:35:16",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "GOVX",
@@ -26814,18 +27630,6 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "SLXNW",
-      "name": "Silexion Therapeutics Corp W",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-10",
-      "haltTime": "19:50:00",
-      "reasonCode": "T3",
-      "reason": "News and Resumption Times",
-      "resumptionDate": "2026-11-11",
-      "resumptionTime": "09:05:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "GOVX",
       "name": "GeoVax Labs, Inc. Cmn Stk",
       "exchange": "Nasdaq",
@@ -26847,6 +27651,18 @@
       "reason": "News and Resumption Times",
       "resumptionDate": "2026-11-11",
       "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "SLXNW",
+      "name": "Silexion Therapeutics Corp W",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-10",
+      "haltTime": "19:50:00",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-11-11",
+      "resumptionTime": "09:05:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -28242,8 +29058,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "PSQH",
-      "name": "\"PSQ Holdings, Inc.\"",
+      "symbol": "PSQH WS",
+      "name": "\"PSQ Holdings, Inc. Warrants, Each whole warrant exercisable for 1/15th of a share of Class A common stock at an exercise price of $172.50 per share\"",
       "exchange": "NYSE",
       "haltDate": "2026-11-09",
       "haltTime": "16:43:07",
@@ -28254,8 +29070,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "PSQH WS",
-      "name": "\"PSQ Holdings, Inc. Warrants, Each whole warrant exercisable for 1/15th of a share of Class A common stock at an exercise price of $172.50 per share\"",
+      "symbol": "PSQH",
+      "name": "\"PSQ Holdings, Inc.\"",
       "exchange": "NYSE",
       "haltDate": "2026-11-09",
       "haltTime": "16:43:07",
@@ -29574,18 +30390,6 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "WCT",
-      "name": "Wellchange Holdings Company Limited Class A Ordinary shares",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-09",
-      "haltTime": "02:54:38",
-      "reasonCode": "",
-      "reason": "News Pending",
-      "resumptionDate": "2026-11-09",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "SMXWW",
       "name": "SMX (Security Matters) Public Limited Company Warrant",
       "exchange": "Nasdaq",
@@ -29610,11 +30414,11 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "ALPS",
-      "name": "ALPS Group Inc Ordinary Share",
+      "symbol": "WCT",
+      "name": "Wellchange Holdings Company Limited Class A Ordinary shares",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-09",
-      "haltTime": "02:48:05",
+      "haltTime": "02:54:38",
       "reasonCode": "",
       "reason": "News Pending",
       "resumptionDate": "2026-11-09",
@@ -29670,6 +30474,18 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
+      "symbol": "ALPS",
+      "name": "ALPS Group Inc Ordinary Share",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-09",
+      "haltTime": "02:48:05",
+      "reasonCode": "",
+      "reason": "News Pending",
+      "resumptionDate": "2026-11-09",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
       "symbol": "MMT",
       "name": "Aberdeen Multi-Market Income Fund",
       "exchange": "NYSE",
@@ -29694,8 +30510,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "STKH",
-      "name": "Steakholder Foods Ltd. ADS",
+      "symbol": "ALPS",
+      "name": "ALPS Group Inc Ordinary Share",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-06",
       "haltTime": "19:50:00",
@@ -29790,8 +30606,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "ALPS",
-      "name": "ALPS Group Inc Ordinary Share",
+      "symbol": "STKH",
+      "name": "Steakholder Foods Ltd. ADS",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-06",
       "haltTime": "19:50:00",
@@ -29814,18 +30630,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "PSQH WS",
-      "name": "\"PSQ Holdings, Inc. Warrants, Each whole warrant exercisable for 1/15th of a share of Class A common stock at an exercise price of $172.50 per share\"",
-      "exchange": "NYSE",
-      "haltDate": "2026-11-06",
-      "haltTime": "16:04:00",
-      "reasonCode": "",
-      "reason": "Regulatory Concern",
-      "resumptionDate": "",
-      "resumptionTime": "See Subsequent Halt",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "PSQH.W",
       "name": "PSQ Holdings, Inc. Warrants, each exercisable for one share of Class A common stock at an exercise p",
       "exchange": "NYSE",
@@ -29836,6 +30640,18 @@
       "resumptionDate": "",
       "resumptionTime": "17:04:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "PSQH WS",
+      "name": "\"PSQ Holdings, Inc. Warrants, Each whole warrant exercisable for 1/15th of a share of Class A common stock at an exercise price of $172.50 per share\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-11-06",
+      "haltTime": "16:04:00",
+      "reasonCode": "",
+      "reason": "Regulatory Concern",
+      "resumptionDate": "",
+      "resumptionTime": "See Subsequent Halt",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
       "symbol": "JL",
@@ -30270,18 +31086,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "GTN A",
-      "name": "\"Gray Media, Inc. Class A\"",
-      "exchange": "NYSE",
-      "haltDate": "2026-11-06",
-      "haltTime": "09:50:47",
-      "reasonCode": "",
-      "reason": "LULD Pause",
-      "resumptionDate": "2026-11-06",
-      "resumptionTime": "09:55:47",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "GTN.A",
       "name": "Gray Media, Inc. Class A Common Stock",
       "exchange": "NYSE",
@@ -30292,6 +31096,18 @@
       "resumptionDate": "2026-11-06",
       "resumptionTime": "09:55:47",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "GTN A",
+      "name": "\"Gray Media, Inc. Class A\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-11-06",
+      "haltTime": "09:50:47",
+      "reasonCode": "",
+      "reason": "LULD Pause",
+      "resumptionDate": "2026-11-06",
+      "resumptionTime": "09:55:47",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
       "symbol": "VIVK",
@@ -30330,18 +31146,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "GTN A",
-      "name": "\"Gray Media, Inc. Class A\"",
-      "exchange": "NYSE",
-      "haltDate": "2026-11-06",
-      "haltTime": "09:41:03",
-      "reasonCode": "",
-      "reason": "LULD Pause",
-      "resumptionDate": "2026-11-06",
-      "resumptionTime": "09:46:30",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "GTN.A",
       "name": "Gray Media, Inc. Class A Common Stock",
       "exchange": "NYSE",
@@ -30352,6 +31156,18 @@
       "resumptionDate": "2026-11-06",
       "resumptionTime": "09:46:30",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "GTN A",
+      "name": "\"Gray Media, Inc. Class A\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-11-06",
+      "haltTime": "09:41:03",
+      "reasonCode": "",
+      "reason": "LULD Pause",
+      "resumptionDate": "2026-11-06",
+      "resumptionTime": "09:46:30",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
       "symbol": "VIVK",
@@ -30450,18 +31266,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "LTGO",
-      "name": "Latigo Biotherapeutics Cmn Stk",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-06",
-      "haltTime": "09:30:57",
-      "reasonCode": "LUDP",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-11-06",
-      "resumptionTime": "09:40:57",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "VIVK",
       "name": "Vivakor, Inc. Cm St",
       "exchange": "Nasdaq",
@@ -30471,6 +31275,18 @@
       "reason": "Volatility Trading Pause (LULD)",
       "resumptionDate": "2026-11-06",
       "resumptionTime": "09:35:57",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "LTGO",
+      "name": "Latigo Biotherapeutics Cmn Stk",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-06",
+      "haltTime": "09:30:57",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-11-06",
+      "resumptionTime": "09:40:57",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -30534,18 +31350,6 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "CDTTW",
-      "name": "CDT Equity Inc. Warrant",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-06",
-      "haltTime": "02:41:47",
-      "reasonCode": "",
-      "reason": "News Pending",
-      "resumptionDate": "2026-11-06",
-      "resumptionTime": "09:05:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "AIIOW",
       "name": "Robo.ai Inc. Warrant",
       "exchange": "Nasdaq",
@@ -30567,18 +31371,6 @@
       "reason": "News Pending",
       "resumptionDate": "2026-11-06",
       "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "NEXRW",
-      "name": "Nexera Technologies Ltd Warrant",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-06",
-      "haltTime": "02:41:47",
-      "reasonCode": "",
-      "reason": "News Pending",
-      "resumptionDate": "2026-11-06",
-      "resumptionTime": "09:05:00",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
@@ -30628,6 +31420,42 @@
       "resumptionDate": "2026-11-06",
       "resumptionTime": "09:00:00",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "CDTTW",
+      "name": "CDT Equity Inc. Warrant",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-06",
+      "haltTime": "02:41:47",
+      "reasonCode": "",
+      "reason": "News Pending",
+      "resumptionDate": "2026-11-06",
+      "resumptionTime": "09:05:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "NEXRW",
+      "name": "Nexera Technologies Ltd Warrant",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-06",
+      "haltTime": "02:41:47",
+      "reasonCode": "",
+      "reason": "News Pending",
+      "resumptionDate": "2026-11-06",
+      "resumptionTime": "09:05:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "AIIOW",
+      "name": "Robo.ai Inc. Wt",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-11-05",
+      "haltTime": "19:50:00",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-11-06",
+      "resumptionTime": "09:05:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "BWMN",
@@ -30714,18 +31542,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "AIIO",
-      "name": "Robo.ai Inc. ORD B",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-11-05",
-      "haltTime": "19:50:00",
-      "reasonCode": "T3",
-      "reason": "News and Resumption Times",
-      "resumptionDate": "2026-11-06",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "NEXRW",
       "name": "Nexera Technologies Ltd Wt",
       "exchange": "Nasdaq",
@@ -30738,15 +31554,15 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "AIIOW",
-      "name": "Robo.ai Inc. Wt",
+      "symbol": "AIIO",
+      "name": "Robo.ai Inc. ORD B",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-05",
       "haltTime": "19:50:00",
       "reasonCode": "T3",
       "reason": "News and Resumption Times",
       "resumptionDate": "2026-11-06",
-      "resumptionTime": "09:05:00",
+      "resumptionTime": "09:00:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -31242,8 +32058,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "RGTC",
-      "name": "Corgi RGTI 2x Daily ETF",
+      "symbol": "RMBC",
+      "name": "Corgi RMBS 2x Daily ETF",
       "exchange": "Non NASDAQ",
       "haltDate": "2026-11-05",
       "haltTime": "10:51:32",
@@ -31254,8 +32070,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "RMBC",
-      "name": "Corgi RMBS 2x Daily ETF",
+      "symbol": "RGTC",
+      "name": "Corgi RGTI 2x Daily ETF",
       "exchange": "Non NASDAQ",
       "haltDate": "2026-11-05",
       "haltTime": "10:51:32",
@@ -32010,8 +32826,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "XXII",
-      "name": "22nd Century Group Inc.",
+      "symbol": "INM",
+      "name": "InMed Pharmaceuticals Inc. Common Shares",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-05",
       "haltTime": "03:01:43",
@@ -32034,8 +32850,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "INM",
-      "name": "InMed Pharmaceuticals Inc. Common Shares",
+      "symbol": "XXII",
+      "name": "22nd Century Group Inc.",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-05",
       "haltTime": "03:01:43",
@@ -33630,8 +34446,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "UFG",
-      "name": "Uni-Fuels Holdings Limited Class A Ordinary Shares",
+      "symbol": "BJDX",
+      "name": "\"Bluejay Diagnostics, Inc. Common Stock\"",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-03",
       "haltTime": "02:33:35",
@@ -33642,8 +34458,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "BJDX",
-      "name": "\"Bluejay Diagnostics, Inc. Common Stock\"",
+      "symbol": "UFG",
+      "name": "Uni-Fuels Holdings Limited Class A Ordinary Shares",
       "exchange": "Nasdaq",
       "haltDate": "2026-11-03",
       "haltTime": "02:33:35",
@@ -35022,44 +35838,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "WHLRL",
-      "name": "Wheeler Real Est 7 Sr Cnv Nts",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-29",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:05:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "NXXT",
-      "name": "NextNRG, Inc. Common Stk",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-29",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "IVF",
-      "name": "INVO Fertility, Inc. Cmn Stk",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-29",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "MASK",
-      "name": "3 E Ntwk Tech Gp Ord A",
+      "symbol": "WFF",
+      "name": "WF Hldg Ltd Ord",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-29",
       "haltTime": "19:50:00",
@@ -35082,20 +35862,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "WHLRP",
-      "name": "Wheeler REIT Cl B Prfd Stk",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-29",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:05:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "WHLR",
-      "name": "Wheeler Real Estate Investment",
+      "symbol": "MASK",
+      "name": "3 E Ntwk Tech Gp Ord A",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-29",
       "haltTime": "19:50:00",
@@ -35118,8 +35886,56 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "WFF",
-      "name": "WF Hldg Ltd Ord",
+      "symbol": "NXXT",
+      "name": "NextNRG, Inc. Common Stk",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-29",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "WHLRL",
+      "name": "Wheeler Real Est 7 Sr Cnv Nts",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-29",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:05:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "WHLRP",
+      "name": "Wheeler REIT Cl B Prfd Stk",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-29",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:05:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "IVF",
+      "name": "INVO Fertility, Inc. Cmn Stk",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-29",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "WHLR",
+      "name": "Wheeler Real Estate Investment",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-29",
       "haltTime": "19:50:00",
@@ -35562,18 +36378,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "FINW",
-      "name": "FinWise Bancorp Cm",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-29",
-      "haltTime": "09:30:20",
-      "reasonCode": "LUDP",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-10-29",
-      "resumptionTime": "09:40:20",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "RETO",
       "name": "ReTo Eco-Solutions Cl A Shs",
       "exchange": "Nasdaq",
@@ -35583,6 +36387,18 @@
       "reason": "Volatility Trading Pause (LULD)",
       "resumptionDate": "2026-10-29",
       "resumptionTime": "09:35:20",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "FINW",
+      "name": "FinWise Bancorp Cm",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-29",
+      "haltTime": "09:30:20",
+      "reasonCode": "LUDP",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-10-29",
+      "resumptionTime": "09:40:20",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -37026,18 +37842,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "GTN.A",
-      "name": "Gray Media, Inc. Class A Common Stock",
-      "exchange": "NYSE",
-      "haltDate": "2026-10-26",
-      "haltTime": "10:08:45",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-10-26",
-      "resumptionTime": "10:14:58",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "GTN A",
       "name": "\"Gray Media, Inc. Class A\"",
       "exchange": "NYSE",
@@ -37048,6 +37852,18 @@
       "resumptionDate": "2026-10-26",
       "resumptionTime": "10:14:58",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "GTN.A",
+      "name": "Gray Media, Inc. Class A Common Stock",
+      "exchange": "NYSE",
+      "haltDate": "2026-10-26",
+      "haltTime": "10:08:45",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-10-26",
+      "resumptionTime": "10:14:58",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "MACI",
@@ -37410,18 +38226,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "WSO.B",
-      "name": "Watsco, Inc. Class B Common Stock",
-      "exchange": "NYSE",
-      "haltDate": "2026-10-26",
-      "haltTime": "09:30:15",
-      "reasonCode": "M",
-      "reason": "Volatility Trading Pause (LULD)",
-      "resumptionDate": "2026-10-26",
-      "resumptionTime": "09:35:15",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "WSO B",
       "name": "\"Watsco, Inc. Class B\"",
       "exchange": "NYSE",
@@ -37432,6 +38236,18 @@
       "resumptionDate": "2026-10-26",
       "resumptionTime": "09:35:15",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "WSO.B",
+      "name": "Watsco, Inc. Class B Common Stock",
+      "exchange": "NYSE",
+      "haltDate": "2026-10-26",
+      "haltTime": "09:30:15",
+      "reasonCode": "M",
+      "reason": "Volatility Trading Pause (LULD)",
+      "resumptionDate": "2026-10-26",
+      "resumptionTime": "09:35:15",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "WEAV",
@@ -37530,6 +38346,30 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
+      "symbol": "HCTI",
+      "name": "Healthcare Triangle, Inc Cm St",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-23",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "TWG",
+      "name": "Top Wlth Grp Hldg Ord A",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-23",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
       "symbol": "SBFMW",
       "name": "Sunshine Biopharma Inc. Wt",
       "exchange": "Nasdaq",
@@ -37590,6 +38430,18 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
+      "symbol": "IPW",
+      "name": "iPower Inc. CS",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-23",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
       "symbol": "SXTC",
       "name": "China SXT Pharma Class A Ords",
       "exchange": "Nasdaq",
@@ -37614,56 +38466,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "IPW",
-      "name": "iPower Inc. CS",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-23",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "TWG",
-      "name": "Top Wlth Grp Hldg Ord A",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-23",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "HCTI",
-      "name": "Healthcare Triangle, Inc Cm St",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-23",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "GCTK",
       "name": "GlucoTrack, Inc. Cm St",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-23",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "LHSW",
-      "name": "Lianhe Swl Intl Gp Ld Cl A Ord",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-23",
       "haltTime": "19:50:00",
@@ -37688,6 +38492,18 @@
     {
       "symbol": "BDRX",
       "name": "Biodexa Pharmactls plc ADS",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-23",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "LHSW",
+      "name": "Lianhe Swl Intl Gp Ld Cl A Ord",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-23",
       "haltTime": "19:50:00",
@@ -38502,8 +39318,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "PASW",
-      "name": "Ping An Biomedical Co Cl A Ord",
+      "symbol": "NIVF",
+      "name": "NewGenIvf Group Limited Os",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-22",
       "haltTime": "19:50:00",
@@ -38514,8 +39330,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "NIVF",
-      "name": "NewGenIvf Group Limited Os",
+      "symbol": "PASW",
+      "name": "Ping An Biomedical Co Cl A Ord",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-22",
       "haltTime": "19:50:00",
@@ -38598,18 +39414,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "FPS",
-      "name": "Forgent Power Solutions, Inc.",
-      "exchange": "NYSE",
-      "haltDate": "2026-10-22",
-      "haltTime": "15:11:44",
-      "reasonCode": "T3",
-      "reason": "News and Resumption Times",
-      "resumptionDate": "2026-10-22",
-      "resumptionTime": "15:32:52",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "FPSX",
       "name": "Leverage Shares 2X Long FPS Daily ETF",
       "exchange": "Non NASDAQ",
@@ -38619,6 +39423,18 @@
       "reason": "News and Resumption Times",
       "resumptionDate": "2026-10-22",
       "resumptionTime": "15:42:52",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "FPS",
+      "name": "Forgent Power Solutions, Inc.",
+      "exchange": "NYSE",
+      "haltDate": "2026-10-22",
+      "haltTime": "15:11:44",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-10-22",
+      "resumptionTime": "15:32:52",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -39174,6 +39990,18 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
+      "symbol": "PW PRA",
+      "name": "\"Power REIT  7.75% Series A Cumulative Redeemable Perpetual Preferred Stock, Liquidation Preference $25.00 per Share\"",
+      "exchange": "NYSE American",
+      "haltDate": "2026-10-21",
+      "haltTime": "15:01:19",
+      "reasonCode": "",
+      "reason": "LULD Pause",
+      "resumptionDate": "2026-10-21",
+      "resumptionTime": "15:06:19",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
       "symbol": "PW-A",
       "name": "",
       "exchange": "AMEX",
@@ -39186,15 +40014,15 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "PW PRA",
-      "name": "\"Power REIT  7.75% Series A Cumulative Redeemable Perpetual Preferred Stock, Liquidation Preference $25.00 per Share\"",
-      "exchange": "NYSE American",
+      "symbol": "PNFP PRA",
+      "name": "\"Pinnacle Financial Partners, Inc. Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series A\"",
+      "exchange": "NYSE",
       "haltDate": "2026-10-21",
-      "haltTime": "15:01:19",
+      "haltTime": "14:35:15",
       "reasonCode": "",
-      "reason": "LULD Pause",
+      "reason": "News Pending",
       "resumptionDate": "2026-10-21",
-      "resumptionTime": "15:06:19",
+      "resumptionTime": "15:28:38",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
@@ -39267,18 +40095,6 @@
       "reason": "News Pending",
       "resumptionDate": "2026-10-21",
       "resumptionTime": "15:30:46",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
-      "symbol": "PNFP PRA",
-      "name": "\"Pinnacle Financial Partners, Inc. Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series A\"",
-      "exchange": "NYSE",
-      "haltDate": "2026-10-21",
-      "haltTime": "14:35:15",
-      "reasonCode": "",
-      "reason": "News Pending",
-      "resumptionDate": "2026-10-21",
-      "resumptionTime": "15:28:38",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
@@ -39618,8 +40434,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "EHGO",
-      "name": "Eshallgo Inc. Cl A Ord Shs",
+      "symbol": "POM",
+      "name": "POMDOCTOR LIMITED ADS",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-20",
       "haltTime": "19:50:00",
@@ -39630,8 +40446,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "POM",
-      "name": "POMDOCTOR LIMITED ADS",
+      "symbol": "EHGO",
+      "name": "Eshallgo Inc. Cl A Ord Shs",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-20",
       "haltTime": "19:50:00",
@@ -40122,18 +40938,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "AHT PRG",
-      "name": "\"Ashford Hospitality Trust, Inc   7.375% Series G Cumulative Preferred Stock\"",
-      "exchange": "NYSE",
-      "haltDate": "2026-10-19",
-      "haltTime": "15:53:56",
-      "reasonCode": "",
-      "reason": "LULD Pause",
-      "resumptionDate": "2026-10-19",
-      "resumptionTime": "16:07:31",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "AHT-G",
       "name": "",
       "exchange": "NYSE",
@@ -40144,6 +40948,18 @@
       "resumptionDate": "2026-10-19",
       "resumptionTime": "16:00:02",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "AHT PRG",
+      "name": "\"Ashford Hospitality Trust, Inc   7.375% Series G Cumulative Preferred Stock\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-10-19",
+      "haltTime": "15:53:56",
+      "reasonCode": "",
+      "reason": "LULD Pause",
+      "resumptionDate": "2026-10-19",
+      "resumptionTime": "16:07:31",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
       "symbol": "LCU",
@@ -40746,20 +41562,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "CAPS",
-      "name": "Capstone Holding Corp. Com Stk",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-16",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "FRGT",
-      "name": "Freight Tech Inc. Ord Shs",
+      "symbol": "OBAI",
+      "name": "Our Bond, Inc. CS",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-16",
       "haltTime": "19:50:00",
@@ -40782,8 +41586,20 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "OBAI",
-      "name": "Our Bond, Inc. CS",
+      "symbol": "CAPS",
+      "name": "Capstone Holding Corp. Com Stk",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-16",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "FRGT",
+      "name": "Freight Tech Inc. Ord Shs",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-16",
       "haltTime": "19:50:00",
@@ -42054,18 +42870,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "TJGC",
-      "name": "TJGC Grp Ltd Ord A",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-14",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "BTOC",
       "name": "Armlogi Holding Corp. CS",
       "exchange": "Nasdaq",
@@ -42075,6 +42879,18 @@
       "reason": "News Pending",
       "resumptionDate": "",
       "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "TJGC",
+      "name": "TJGC Grp Ltd Ord A",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-14",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -44826,8 +45642,8 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "MDCX",
-      "name": "Medicus Pharma Ltd Common Stk",
+      "symbol": "NIVF",
+      "name": "NewGenIvf Group Limited Os",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-09",
       "haltTime": "19:50:00",
@@ -44838,8 +45654,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "NXGLW",
-      "name": "NexGel, Inc",
+      "symbol": "MDCXW",
+      "name": "Medicus Pharma Ltd. Wt",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-09",
       "haltTime": "19:50:00",
@@ -44850,20 +45666,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "DFLIW",
-      "name": "Dragonfly Energy Wts",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-09",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:05:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "DFLI",
-      "name": "Dragonfly Energy Holdings Corp",
+      "symbol": "ZBAO",
+      "name": "Zhibao Tech Inc Ord A",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-09",
       "haltTime": "19:50:00",
@@ -44898,32 +45702,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "ZBAO",
-      "name": "Zhibao Tech Inc Ord A",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-09",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "NIVF",
-      "name": "NewGenIvf Group Limited Os",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-09",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "MDCXW",
-      "name": "Medicus Pharma Ltd. Wt",
+      "symbol": "DFLIW",
+      "name": "Dragonfly Energy Wts",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-09",
       "haltTime": "19:50:00",
@@ -44931,6 +45711,42 @@
       "reason": "News Pending",
       "resumptionDate": "",
       "resumptionTime": "09:05:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "NXGLW",
+      "name": "NexGel, Inc",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-09",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:05:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "MDCX",
+      "name": "Medicus Pharma Ltd Common Stk",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-09",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "DFLI",
+      "name": "Dragonfly Energy Holdings Corp",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-09",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -46494,6 +47310,18 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
+      "symbol": "DAAQU",
+      "name": "Digital Asset Acq Corp Units",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-08",
+      "haltTime": "09:10:00",
+      "reasonCode": "T3",
+      "reason": "News and Resumption Times",
+      "resumptionDate": "2026-10-08",
+      "resumptionTime": "10:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
       "symbol": "DAAQW",
       "name": "Digital Asset Acquisition Corp",
       "exchange": "Nasdaq",
@@ -46515,18 +47343,6 @@
       "reason": "News and Resumption Times",
       "resumptionDate": "2026-10-08",
       "resumptionTime": "09:55:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "DAAQU",
-      "name": "Digital Asset Acq Corp Units",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-08",
-      "haltTime": "09:10:00",
-      "reasonCode": "T3",
-      "reason": "News and Resumption Times",
-      "resumptionDate": "2026-10-08",
-      "resumptionTime": "10:00:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -48102,8 +48918,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "AVBP",
-      "name": "ArriVent BioPharma Inc Cmn Stk",
+      "symbol": "OPCH",
+      "name": "Option Care Health, Inc.",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-06",
       "haltTime": "07:55:00",
@@ -48114,8 +48930,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "OPCH",
-      "name": "Option Care Health, Inc.",
+      "symbol": "AVBP",
+      "name": "ArriVent BioPharma Inc Cmn Stk",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-06",
       "haltTime": "07:55:00",
@@ -48138,15 +48954,27 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "ITOC",
-      "name": "iTonic Holdings Ltd Cl A Ord",
+      "symbol": "WBD",
+      "name": "Warner Brs Disc Srs A Cmn",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-05",
       "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
+      "reasonCode": "T12",
+      "reason": "Additional Information Requested by Nasdaq",
       "resumptionDate": "",
-      "resumptionTime": "09:00:00",
+      "resumptionTime": "00:00:01",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "SLP",
+      "name": "Simulations Plus Inc",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-10-05",
+      "haltTime": "19:50:00",
+      "reasonCode": "T12",
+      "reason": "Additional Information Requested by Nasdaq",
+      "resumptionDate": "",
+      "resumptionTime": "00:00:01",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -48174,27 +49002,15 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "SLP",
-      "name": "Simulations Plus Inc",
+      "symbol": "ITOC",
+      "name": "iTonic Holdings Ltd Cl A Ord",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-05",
       "haltTime": "19:50:00",
-      "reasonCode": "T12",
-      "reason": "Additional Information Requested by Nasdaq",
+      "reasonCode": "T1",
+      "reason": "News Pending",
       "resumptionDate": "",
-      "resumptionTime": "00:00:01",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "WBD",
-      "name": "Warner Brs Disc Srs A Cmn",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-10-05",
-      "haltTime": "19:50:00",
-      "reasonCode": "T12",
-      "reason": "Additional Information Requested by Nasdaq",
-      "resumptionDate": "",
-      "resumptionTime": "00:00:01",
+      "resumptionTime": "09:00:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -48786,18 +49602,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "VJET",
-      "name": "\"Flyte Aviation, Inc.\"",
-      "exchange": "NYSE American",
-      "haltDate": "2026-10-05",
-      "haltTime": "00:22:11",
-      "reasonCode": "",
-      "reason": "Corporate Action",
-      "resumptionDate": "2026-10-05",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "WQEY",
       "name": "WISeQey Corp Ordinary Shares",
       "exchange": "Nasdaq",
@@ -48805,6 +49609,18 @@
       "haltTime": "00:22:11",
       "reasonCode": "",
       "reason": "News Pending",
+      "resumptionDate": "2026-10-05",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "VJET",
+      "name": "\"Flyte Aviation, Inc.\"",
+      "exchange": "NYSE American",
+      "haltDate": "2026-10-05",
+      "haltTime": "00:22:11",
+      "reasonCode": "",
+      "reason": "Corporate Action",
       "resumptionDate": "2026-10-05",
       "resumptionTime": "09:00:00",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
@@ -49374,8 +50190,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "RETO",
-      "name": "ReTo Eco-Solutions Cl A Shs",
+      "symbol": "ZCMD",
+      "name": "Zhongchao Cl A Ordinary Shs",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-01",
       "haltTime": "19:50:00",
@@ -49386,8 +50202,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "ZCMD",
-      "name": "Zhongchao Cl A Ordinary Shs",
+      "symbol": "RETO",
+      "name": "ReTo Eco-Solutions Cl A Shs",
       "exchange": "Nasdaq",
       "haltDate": "2026-10-01",
       "haltTime": "19:50:00",
@@ -50670,18 +51486,6 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "SHFSW",
-      "name": "SHF Holdings, Inc. Wts",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-09-29",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:05:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
       "symbol": "SHFS",
       "name": "SHF Holdings, Inc. Cl A Cmn",
       "exchange": "Nasdaq",
@@ -50691,6 +51495,18 @@
       "reason": "News Pending",
       "resumptionDate": "",
       "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "SHFSW",
+      "name": "SHF Holdings, Inc. Wts",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-09-29",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:05:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -51006,8 +51822,8 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "TRUG",
-      "name": "TruGolf Holdings Inc Cl A Cm",
+      "symbol": "AGRZ",
+      "name": "Agroz Inc. Class A Ordinary Sh",
       "exchange": "Nasdaq",
       "haltDate": "2026-09-28",
       "haltTime": "19:50:00",
@@ -51015,42 +51831,6 @@
       "reason": "News Pending",
       "resumptionDate": "",
       "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "CDT",
-      "name": "CDT Equity Inc. Common Stock",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-09-28",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "VRME",
-      "name": "VerifyMe, Inc. Cm St",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-09-28",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:00:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "CDTTW",
-      "name": "CDT Equity Inc. Warrant",
-      "exchange": "Nasdaq",
-      "haltDate": "2026-09-28",
-      "haltTime": "19:50:00",
-      "reasonCode": "T1",
-      "reason": "News Pending",
-      "resumptionDate": "",
-      "resumptionTime": "09:05:00",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
@@ -51078,8 +51858,44 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "AGRZ",
-      "name": "Agroz Inc. Class A Ordinary Sh",
+      "symbol": "TRUG",
+      "name": "TruGolf Holdings Inc Cl A Cm",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-09-28",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "CDTTW",
+      "name": "CDT Equity Inc. Warrant",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-09-28",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:05:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "CDT",
+      "name": "CDT Equity Inc. Common Stock",
+      "exchange": "Nasdaq",
+      "haltDate": "2026-09-28",
+      "haltTime": "19:50:00",
+      "reasonCode": "T1",
+      "reason": "News Pending",
+      "resumptionDate": "",
+      "resumptionTime": "09:00:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "VRME",
+      "name": "VerifyMe, Inc. Cm St",
       "exchange": "Nasdaq",
       "haltDate": "2026-09-28",
       "haltTime": "19:50:00",
@@ -52098,18 +52914,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "SBXD U",
-      "name": "\"SilverBox Corp IV Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
-      "exchange": "NYSE",
-      "haltDate": "2026-09-25",
-      "haltTime": "16:38:39",
-      "reasonCode": "",
-      "reason": "News Dissemination",
-      "resumptionDate": "",
-      "resumptionTime": "",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "SBXD WS",
       "name": "\"SilverBox Corp IV Redeemable warrants, each whole warrant exercisable for one Class A Ordinary Share at an exercise price of $11.50\"",
       "exchange": "NYSE",
@@ -52134,28 +52938,16 @@
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
-      "symbol": "SBXD.W",
-      "name": "SilverBox Corp IV Redeemable warrants, each whole warrant exercisable for one Class A Ordinary Share",
+      "symbol": "SBXD U",
+      "name": "\"SilverBox Corp IV Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant\"",
       "exchange": "NYSE",
       "haltDate": "2026-09-25",
-      "haltTime": "16:05:05",
-      "reasonCode": "H11",
-      "reason": "Regulatory Concern",
+      "haltTime": "16:38:39",
+      "reasonCode": "",
+      "reason": "News Dissemination",
       "resumptionDate": "",
-      "resumptionTime": "17:04:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
-    },
-    {
-      "symbol": "SBXD",
-      "name": "SilverBox Corp IV Class A Ordinary Shares",
-      "exchange": "NYSE",
-      "haltDate": "2026-09-25",
-      "haltTime": "16:05:05",
-      "reasonCode": "H11",
-      "reason": "Regulatory Concern",
-      "resumptionDate": "",
-      "resumptionTime": "17:04:00",
-      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+      "resumptionTime": "",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
       "symbol": "SBXD U",
@@ -52192,6 +52984,30 @@
       "resumptionDate": "",
       "resumptionTime": "See Subsequent Halt",
       "sourceUrl": "https://www.nyse.com/trade/trading-halts"
+    },
+    {
+      "symbol": "SBXD",
+      "name": "SilverBox Corp IV Class A Ordinary Shares",
+      "exchange": "NYSE",
+      "haltDate": "2026-09-25",
+      "haltTime": "16:05:05",
+      "reasonCode": "H11",
+      "reason": "Regulatory Concern",
+      "resumptionDate": "",
+      "resumptionTime": "17:04:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "SBXD.W",
+      "name": "SilverBox Corp IV Redeemable warrants, each whole warrant exercisable for one Class A Ordinary Share",
+      "exchange": "NYSE",
+      "haltDate": "2026-09-25",
+      "haltTime": "16:05:05",
+      "reasonCode": "H11",
+      "reason": "Regulatory Concern",
+      "resumptionDate": "",
+      "resumptionTime": "17:04:00",
+      "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
       "symbol": "WZRD",
@@ -52530,18 +53346,6 @@
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
     },
     {
-      "symbol": "VACI U",
-      "name": "\"Viking Acquisition Corp. I Units, each consisting of one Class A ordinary share and one-third of one Warrant\"",
-      "exchange": "NYSE",
-      "haltDate": "2026-09-25",
-      "haltTime": "11:52:15",
-      "reasonCode": "",
-      "reason": "LULD Pause",
-      "resumptionDate": "2026-09-25",
-      "resumptionTime": "11:57:15",
-      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
-    },
-    {
       "symbol": "VACI=",
       "name": "",
       "exchange": "NYSE",
@@ -52552,6 +53356,18 @@
       "resumptionDate": "2026-09-25",
       "resumptionTime": "11:57:15",
       "sourceUrl": "https://www.nasdaqtrader.com/trader.aspx?id=tradehalts"
+    },
+    {
+      "symbol": "VACI U",
+      "name": "\"Viking Acquisition Corp. I Units, each consisting of one Class A ordinary share and one-third of one Warrant\"",
+      "exchange": "NYSE",
+      "haltDate": "2026-09-25",
+      "haltTime": "11:52:15",
+      "reasonCode": "",
+      "reason": "LULD Pause",
+      "resumptionDate": "2026-09-25",
+      "resumptionTime": "11:57:15",
+      "sourceUrl": "https://www.nyse.com/trade/trading-halts"
     },
     {
       "symbol": "IPST",
